@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><style>
+@font-face{font-family:IB;src:url(file:///usr/share/fonts/opentype/inter/InterDisplay-Black.otf)}
+@font-face{font-family:IE;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)}
+body{margin:0;background:transparent}
+#avatar{width:1080px;height:1080px}
+#pill{width:760px;height:170px}
+</style></head><body>
+<svg id="avatar" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <clipPath id="above"><rect x="0" y="0" width="1080" height="505"/></clipPath>
+  <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE14D"/><stop offset="1" stop-color="#FFB800"/></linearGradient>
+ </defs>
+ <rect width="1080" height="1080" fill="#111111"/>
+ <!-- soleil levant (chaque matin) -->
+ <g clip-path="url(#above)">
+  <g stroke="#FFD400" stroke-width="16" stroke-linecap="round">
+   <line x1="540" y1="150" x2="540" y2="110"/><line x1="400" y1="190" x2="378" y2="156"/><line x1="680" y1="190" x2="702" y2="156"/>
+   <line x1="300" y1="290" x2="266" y2="270"/><line x1="780" y1="290" x2="814" y2="270"/>
+  </g>
+  <circle cx="540" cy="420" r="215" fill="url(#sun)"/>
+ </g>
+ <!-- terril du Pays Noir -->
+ <path d="M 180 505 C 300 470 380 330 470 290 C 515 270 565 270 610 290 C 700 330 780 470 900 505 Z" fill="#111111" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+ <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.35">
+  <path d="M 430 360 C 470 340 520 335 560 345" fill="none"/><path d="M 380 420 C 450 395 560 390 640 410" fill="none"/>
+ </g>
+ <rect x="150" y="498" width="780" height="14" rx="7" fill="#FFFFFF"/>
+ <text x="540" y="625" text-anchor="middle" font-family="IB" font-size="96" fill="#FFD400" letter-spacing="4">LE P'TIT</text>
+ <text x="540" y="815" text-anchor="middle" font-family="IB" font-size="222" fill="#FFFFFF" letter-spacing="-4">CAROLO</text>
+ <text x="540" y="880" text-anchor="middle" font-family="IE" font-size="32" fill="#BBBBBB" letter-spacing="3">PAR UN CAROLO, POUR LES CAROLOS</text>
+</svg>
+<svg id="pill" viewBox="0 0 760 170" xmlns="http://www.w3.org/2000/svg">
+ <defs><clipPath id="ab2"><rect x="0" y="0" width="170" height="106"/></clipPath></defs>
+ <rect x="5" y="5" width="750" height="160" rx="80" fill="#FFFFFF"/>
+ <circle cx="85" cy="85" r="66" fill="#111111"/>
+ <g clip-path="url(#ab2)"><circle cx="85" cy="92" r="40" fill="#FFD400"/></g>
+ <path d="M 37 106 C 58 100 70 74 80 68 C 84 66 88 66 92 68 C 102 74 114 100 135 106 Z" fill="#111111" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+ <rect x="33" y="104" width="104" height="5" rx="2.5" fill="#FFFFFF"/>
+ <text x="175" y="72" font-family="IB" font-size="40" fill="#E0A800" letter-spacing="2">LE P'TIT</text>
+ <text x="173" y="134" font-family="IB" font-size="68" fill="#111111" letter-spacing="-1">CAROLO</text>
+ <circle cx="700" cy="85" r="14" fill="#FFD400"/>
+</svg>
+</body></html>
