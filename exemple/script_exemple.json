@@ -1,0 +1,21 @@
+{
+ "date": "mercredi 2 décembre 2026",
+ "scenes": [
+  {"id": "hook", "type": "hook", "text": "Ce qui t'attend ce mercredi 2 décembre en Belgique.",
+   "chip": "CE MATIN", "title": ["Réunion de crise", "et 11 F-35 qui", "font débat"], "key": "Mercredi 2 décembre",
+   "image_query": ["Palais de la Nation Brussels"], "loc": "Palais de la Nation · Bruxelles", "src": "Belga, La Libre, RTBF"},
+  {"id": "s1", "type": "card", "text": "Nouvelle réunion de crise chez Bart De Wever. Absent lundi, le président de Vooruit, Conner Rousseau, pourrait cette fois être présent.",
+   "name": "Conner Rousseau (Vooruit)", "sub": "Réunion des présidents chez Bart De Wever", "src": "La Libre",
+   "keys": [["Absent lundi", "white"], ["Présence pas exclue mercredi", "yellow"]]},
+  {"id": "s2", "type": "photo", "text": "L'Inspection des finances émet des réserves sur l'achat de onze F-35 supplémentaires. Le dossier passe à la Chambre.",
+   "image_query": ["F-35 Lightning"], "illus": true, "src": "RTBF, La Libre", "keys": [["11 F-35 : réserves de l'Inspection des finances", "yellow"]]},
+  {"id": "s3", "type": "photo", "text": "La taxe sur les plus-values a déjà rapporté près de 290 millions d'euros. L'objectif 2026 est dépassé.",
+   "image_query": ["Brussels stock exchange building"], "loc": "Bourse · Bruxelles", "src": "RTBF", "keys": [["Plus-values : ≈ 290 millions €", "yellow"]]},
+  {"id": "s4", "type": "photo", "text": "Chez Hema, des données de clients ont fuité après le piratage d'un fournisseur.",
+   "image_query": ["laptop code dark keyboard"], "illus": true, "src": "RTBF", "keys": [["Hema : fuite de données clients", "red"]]},
+  {"id": "s5", "type": "card", "text": "Enfin, l'ancien ministre-président de la Communauté française, Philippe Monfils, est décédé ce mardi, à 87 ans.",
+   "name": "Philippe Monfils", "sub": "Ancien ministre-président de la Communauté française", "src": "Belga", "keys": [["Décédé à 87 ans", "white"]]},
+  {"id": "outro", "type": "outro", "text": "Abonne-toi pour ne rien rater de l'actu belge, chaque matin.",
+   "src": "Belga, La Libre, RTBF", "keys": [["Chaque matin · l'actu en 1 minute", "yellow"]]}
+ ]
+}
